@@ -1,5 +1,5 @@
 [InternetShortcut]
-BaseURL=Browser
-URL=https://hit-me.media/123apps-konverter
+BaseURL=ExternalURL
+URL=https://123apps.com/de/
 Comment=ProDiffusion - Open in kiosk mode
-IconFile=/System/Icons/shortcut.webp
+IconFile=https://hit-me.media/wp-content/uploads/2026/11/Screenshot-2026-11-29-140736.png
