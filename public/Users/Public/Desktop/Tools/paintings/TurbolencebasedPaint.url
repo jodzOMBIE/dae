@@ -1,5 +1,5 @@
 [InternetShortcut]
-BaseURL=Browser
+BaseURL=ExternalURL
 URL=https://www.escapemotions.com/experiments/rebelle/index.php
 Comment=ProDiffusion - Open in kiosk mode
-IconFile=/System/Icons/shortcut.webp
+IconFile=https://hit-me.media/wp-content/uploads/2026/11/Screenshot-2026-11-29-163716.png
